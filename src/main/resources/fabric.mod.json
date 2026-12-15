@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "borya_addon",
+  "version": "${version}",
+  "name": "Borya Addon",
+  "description": "Addon Fabric nho chay cung mcfriend Borya 1.5.1.",
+  "authors": [
+    "Borya Addon contributors"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "vn.borya.addon.BoryaAddon"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.17.2",
+    "minecraft": "1.21.1",
+    "java": ">=21",
+    "fabric-api": "*",
+    "mcfriend": ">=1.5.1"
+  },
+  "mixins": [
+    "borya_addon.mixins.json"
+  ]
+}
